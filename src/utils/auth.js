@@ -2,7 +2,7 @@
 const CONFIG = {
   clientId: '1a6f290d-f1d8-4c3c-94e0-807df80ac68e',
   // API base URL for BFF endpoints (proxied in dev, direct in prod)
-  apiBaseUrl: '/api',
+  apiBaseUrl: import.meta.env.VITE_API_BASE_URL || '/api',
   redirectUri: `${window.location.origin}/callback`,
   scopes: 'openid profile email',
   // SSO endpoints (for redirects - no CORS issue)
