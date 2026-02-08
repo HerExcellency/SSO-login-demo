@@ -1,6 +1,6 @@
 // OneScrinID OIDC Configuration
 const CONFIG = {
-  clientId: '1a6f290d-f1d8-4c3c-94e0-807df80ac68e',
+  clientId: '3b603e02-ec8f-475a-9f02-22153aabe3a2',
   // API base URL for BFF endpoints (proxied in dev, direct in prod)
   apiBaseUrl: import.meta.env.VITE_API_BASE_URL || '/api',
   redirectUri: `${window.location.origin}/callback`,
